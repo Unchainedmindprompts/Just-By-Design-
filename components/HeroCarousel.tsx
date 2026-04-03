@@ -5,7 +5,7 @@ import Image from "next/image";
 
 const slides = [
   {
-    image: "https://placehold.co/1600x900/2d4e4e/ffffff?text=Hero+Image+1",
+    image: "/hero.jpeg",
     headline: "VISIBILITY BY DESIGN.",
     subtext:
       "Just By Design helps businesses clarify their brand, strengthen their websites, and grow through strategic design, SEO, and AI-visibility consulting.",
@@ -63,7 +63,7 @@ export default function HeroCarousel() {
             fill
             className="object-cover"
             priority={i === 0}
-            unoptimized
+            unoptimized={slide.image.startsWith("http")}
           />
           {/* Dark overlay */}
           <div className="absolute inset-0 bg-black/55" />
