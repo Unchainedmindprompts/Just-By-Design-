@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply text-brand-dark bg-white;
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+  }
+}
+
+@layer components {
+  .btn-coral {
+    @apply inline-flex items-center gap-2 bg-brand-coral text-white font-semibold px-6 py-3 rounded transition-colors duration-200 hover:bg-brand-coral-dark cursor-pointer;
+    font-family: "Inter", system-ui, sans-serif;
+  }
+
+  .btn-coral-outline {
+    @apply inline-flex items-center gap-2 border-2 border-white text-white font-semibold px-6 py-3 rounded transition-colors duration-200 hover:bg-white hover:text-brand-teal cursor-pointer;
+    font-family: "Inter", system-ui, sans-serif;
+  }
+
+  .section-eyebrow {
+    @apply text-brand-coral text-sm font-semibold uppercase tracking-widest mb-2;
+    font-family: "Inter", system-ui, sans-serif;
+  }
+
+  .section-heading {
+    @apply text-brand-dark leading-tight mb-4;
+    font-family: "Playfair Display", Georgia, serif;
+  }
+
+  .card-shadow {
+    @apply bg-white rounded-xl shadow-md hover:shadow-lg transition-shadow duration-200;
+  }
+
+  .font-display {
+    font-family: "Playfair Display", Georgia, serif;
+  }
+
+  .font-script {
+    font-family: "Dancing Script", cursive;
+  }
+
+  .font-sans {
+    font-family: "Inter", system-ui, sans-serif;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
